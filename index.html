@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Natural Language Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero-card">
+      <div>
+        <p class="eyebrow">Smart calculator</p>
+        <h1>Natural Language Calculator</h1>
+        <p>Type math like <strong>50 + 20%</strong>, <strong>split $120 across 3 people with tax</strong>, or <strong>what’s 15% tip on $80?</strong></p>
+      </div>
+      <div class="hero-visual">🧮</div>
+    </header>
+
+    <main class="calculator-card">
+      <label for="query" class="input-label">Enter your calculation</label>
+      <div class="input-row">
+        <input id="query" type="text" placeholder="e.g. split $120 across 3 people with tax" aria-label="Natural language calculator input" />
+        <button id="calculateBtn">Calculate</button>
+      </div>
+      <div id="result" class="result-panel hidden"></div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
